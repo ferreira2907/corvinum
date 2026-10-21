@@ -1,0 +1,218 @@
+.architecture-scene {
+  position: relative;
+  isolation: isolate;
+  width: 100%;
+  min-width: 0;
+  margin: 0;
+  color: #ffe251;
+  font-family: inherit;
+}
+
+.architecture-scene::before {
+  position: absolute;
+  z-index: -1;
+  inset: 8% -10% 6%;
+  border-radius: 50%;
+  background: radial-gradient(ellipse, rgb(255 226 81 / 5%), transparent 65%);
+  content: '';
+  pointer-events: none;
+}
+
+.architecture-scene__heading {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 0 24px;
+  color: rgb(247 242 232 / 43%);
+  font:
+    9px/1.5 'Courier New',
+    monospace;
+  letter-spacing: 1.65px;
+}
+
+.architecture-scene__stage {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 640 / 550;
+  overflow: hidden;
+}
+
+.architecture-scene__fallback,
+.architecture-scene__canvas {
+  position: absolute;
+  inset: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+
+.architecture-scene__canvas {
+  opacity: 0;
+}
+.architecture-scene--ready .architecture-scene__canvas {
+  opacity: 1;
+}
+.architecture-scene--ready .architecture-scene__fallback {
+  visibility: hidden;
+}
+
+.architecture-scene__north {
+  position: absolute;
+  top: 11%;
+  right: 11%;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  gap: 5px;
+  transform: rotate(29deg);
+  opacity: 0.5;
+}
+
+.architecture-scene__north span {
+  font: 9px/1 monospace;
+}
+.architecture-scene__north svg {
+  width: 22px;
+  height: 28px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1;
+}
+.architecture-scene__scale {
+  position: absolute;
+  bottom: 9%;
+  left: 5%;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: rgb(247 242 232 / 44%);
+  font: 9px/1 monospace;
+}
+.architecture-scene__scale i {
+  width: 55px;
+  height: 5px;
+  border: solid currentColor;
+  border-width: 0 1px 1px;
+}
+.architecture-scene__axis {
+  position: absolute;
+  right: 6%;
+  bottom: 9%;
+  font: 9px/1 monospace;
+  letter-spacing: 1px;
+  color: rgb(247 242 232 / 32%);
+}
+
+.architecture-scene__caption {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+  margin: -12px 24px 0;
+  padding-top: 18px;
+  border-top: 1px solid rgb(247 242 232 / 13%);
+}
+
+.architecture-scene__description {
+  position: relative;
+  padding-left: 14px;
+  color: #f7f2e8;
+  font-size: 11px;
+  line-height: 1.5;
+  letter-spacing: 0.1px;
+}
+.architecture-scene__description > i {
+  position: absolute;
+  top: 6px;
+  left: 0;
+  width: 4px;
+  height: 4px;
+  background: #ffe251;
+  border-radius: 50%;
+}
+.architecture-scene__description > span {
+  display: block;
+  margin-top: 3px;
+  color: rgb(247 242 232 / 65%);
+  font-size: 10px;
+}
+.architecture-scene__controls {
+  display: inline-flex;
+  align-items: center;
+  flex-shrink: 0;
+  gap: 3px;
+  padding: 3px;
+  border: 1px solid rgb(247 242 232 / 16%);
+  border-radius: 3px;
+}
+.architecture-scene__controls button {
+  min-height: 34px;
+  padding: 8px 11px;
+  border: 0;
+  border-radius: 1px;
+  background: transparent;
+  color: rgb(247 242 232 / 63%);
+  font-family: inherit;
+  font-size: 10px;
+  font-weight: 500;
+  line-height: 1.3;
+  cursor: pointer;
+  transition:
+    color 160ms ease,
+    background 160ms ease;
+}
+.architecture-scene__controls button:hover {
+  color: #ffe251;
+  background: rgb(255 226 81 / 6%);
+}
+.architecture-scene__controls button[aria-pressed='true'] {
+  color: #271e28;
+  background: #ffe251;
+}
+.architecture-scene__controls button:focus-visible {
+  outline: 2px solid #f7f2e8;
+  outline-offset: 4px;
+}
+.architecture-scene--compact .architecture-scene__description > span {
+  display: none;
+}
+
+@media (max-width: 680px) {
+  .architecture-scene__heading {
+    padding: 0 12px;
+    font-size: 8px;
+    letter-spacing: 1.2px;
+  }
+  .architecture-scene__caption {
+    gap: 10px;
+    margin: -4px 12px 0;
+    padding-top: 14px;
+  }
+  .architecture-scene__controls button {
+    min-height: 40px;
+    padding: 9px;
+  }
+  .architecture-scene__description {
+    font-size: 10px;
+  }
+  .architecture-scene__description > span {
+    max-width: 130px;
+    font-size: 9px;
+  }
+  .architecture-scene__north {
+    top: 7%;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .architecture-scene__controls button {
+    transition: none;
+  }
+  .architecture-scene__canvas {
+    display: none;
+  }
+  .architecture-scene--ready .architecture-scene__fallback {
+    visibility: visible;
+  }
+}

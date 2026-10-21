@@ -1,0 +1,521 @@
+.planning-app {
+  background: var(--black);
+}
+.service-notice {
+  padding: 14px 18px;
+  border: 1px solid var(--line);
+  border-left: 2px solid var(--gold);
+  margin: 14px 40px 0;
+  background: var(--gold-soft);
+  flex-shrink: 0;
+}
+.service-notice p {
+  font-size: 0.74rem;
+  line-height: 1.7;
+  color: var(--muted);
+  margin: 0 0 8px;
+}
+.service-notice strong {
+  font-weight: 500;
+  color: var(--white);
+}
+.service-notice .text-link {
+  font-size: 0.72rem;
+}
+.planning-app .sidebar {
+  background: var(--panel);
+  padding-top: 28px;
+}
+.planning-app .sidebar .brand {
+  font-size: 1.04rem;
+  letter-spacing: 0.05em;
+}
+.planning-app .brand-tagline {
+  font-size: 0.54rem;
+  letter-spacing: 0.13em;
+}
+.planning-app .new-chat {
+  margin: 32px 0 26px;
+}
+.planning-app .chat-header {
+  min-height: 94px;
+}
+.planning-app .chat-header {
+  flex-shrink: 0;
+}
+.planning-app .chat-header h1 {
+  font-size: 1.03rem;
+}
+.planning-app .chat-header .eyebrow {
+  font-size: 0.58rem;
+  letter-spacing: 0.17em;
+}
+.planning-steps {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 18px;
+  padding: 16px 24px;
+  border-bottom: 1px solid var(--line);
+  flex-shrink: 0;
+}
+.planning-steps > span {
+  font-size: 0.8rem;
+  color: var(--muted);
+  opacity: 0.5;
+}
+.planning-steps button {
+  border: 0;
+  background: none;
+  padding: 4px 0;
+  color: var(--muted);
+  font-size: 0.75rem;
+  white-space: nowrap;
+}
+.planning-steps button > span {
+  font-size: 0.58rem;
+  margin-right: 6px;
+  opacity: 0.65;
+}
+.planning-steps button:hover,
+.planning-steps .is-current {
+  color: var(--gold);
+}
+.planning-app .welcome {
+  max-width: 760px;
+  margin-top: 50px;
+}
+.planning-app .welcome h2 {
+  font-size: clamp(2.5rem, 4.2vw, 4rem);
+  letter-spacing: -0.045em;
+}
+.planning-app .welcome > p:not(.eyebrow) {
+  max-width: 565px;
+  font-size: 0.96rem;
+}
+.planning-app .welcome .eyebrow {
+  font-size: 0.65rem;
+  letter-spacing: 0.13em;
+}
+.planning-app .suggestions {
+  gap: 12px;
+  margin-top: 30px;
+}
+.planning-app .suggestions button {
+  padding: 16px;
+  border: 1px solid var(--line);
+  font-size: 0.8rem;
+  transition:
+    border-color 0.2s,
+    background 0.2s;
+}
+.planning-app .suggestions button:hover {
+  border-color: var(--gold);
+}
+.planning-app .chat-messages {
+  max-width: 820px;
+  gap: 24px;
+}
+.planning-app .message {
+  font-size: 0.9rem;
+  line-height: 1.85;
+}
+.planning-app .user-message {
+  background: var(--panel);
+  border-color: var(--line);
+}
+.planning-app .bot-message {
+  max-width: 94%;
+}
+.planning-app .message-label {
+  font-size: 0.58rem;
+  letter-spacing: 0.16em;
+}
+.planning-app .chat-input {
+  border-color: var(--line);
+  border-radius: 3px;
+  padding: 10px;
+}
+.planning-app .chat-input:focus-within {
+  border-color: var(--gold);
+}
+.planning-app .chat-input textarea {
+  font-size: 0.85rem;
+}
+.planning-app .disclaimer {
+  font-size: 0.62rem;
+}
+.example-banner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  padding: 14px 40px;
+  border-bottom: 1px solid var(--line);
+  background: var(--gold-soft);
+  flex-shrink: 0;
+}
+.example-banner strong,
+.example-label {
+  font-size: 0.6rem;
+  letter-spacing: 0.13em;
+  color: var(--gold);
+}
+.example-banner p {
+  font-size: 0.72rem;
+  color: var(--muted);
+  margin: 3px 0 0;
+  max-width: 640px;
+  line-height: 1.5;
+}
+.example-banner .text-link {
+  flex-shrink: 0;
+  font-size: 0.72rem;
+}
+.service-notice {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 12px 40px;
+  border-bottom: 1px solid var(--line);
+  background: var(--gold-soft);
+  flex-shrink: 0;
+}
+.service-notice p {
+  font-size: 0.72rem;
+  line-height: 1.6;
+  margin: 0;
+  color: var(--muted);
+}
+.service-notice strong {
+  font-weight: 500;
+  color: var(--white);
+}
+.service-notice .text-link {
+  flex-shrink: 0;
+  font-size: 0.68rem;
+}
+@media (max-width: 900px) {
+  .service-notice {
+    padding: 12px 20px;
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 6px;
+  }
+  .service-notice p {
+    font-size: 0.66rem;
+  }
+}
+.example-actions {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 13px 0;
+}
+.example-actions p {
+  margin: 0 auto 0 0;
+  font-size: 0.72rem;
+  color: var(--muted);
+}
+.example-actions strong {
+  color: var(--white);
+  font-weight: 500;
+}
+.example-actions .button,
+.example-actions .outline-button {
+  font-size: 0.75rem;
+  padding: 12px 16px;
+}
+.planning-dialog {
+  width: min(820px, calc(100% - 30px));
+  padding: 38px;
+  background: var(--panel);
+}
+.planning-dialog .dialog-heading h2 {
+  font-size: clamp(1.6rem, 3vw, 2.3rem);
+  letter-spacing: -0.035em;
+  line-height: 1.2;
+}
+.planning-dialog > .muted,
+.context-references > .muted {
+  font-size: 0.85rem;
+  line-height: 1.8;
+  max-width: 650px;
+}
+.planning-dialog .dialog-heading .eyebrow {
+  font-size: 0.6rem;
+}
+.planning-dialog .briefing-fields {
+  gap: 20px 18px;
+}
+.planning-dialog .briefing-fields label {
+  font-size: 0.72rem;
+  color: var(--white);
+}
+.planning-dialog .briefing-fields textarea {
+  font-size: 0.8rem;
+  min-height: 78px;
+  line-height: 1.6;
+}
+.planning-dialog #briefing-hint {
+  font-size: 0.75rem;
+  padding: 12px 16px;
+  background: var(--gold-soft);
+  border-left: 2px solid var(--gold);
+}
+.briefing-reset {
+  background: none;
+  border: 0;
+  border-bottom: 1px solid var(--line);
+  padding: 3px 0;
+  margin-top: 5px;
+  font-size: 0.62rem;
+  color: var(--gold);
+}
+.references-dialog {
+  width: min(1080px, calc(100% - 30px));
+}
+.reference-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+  margin: 28px 0 24px;
+}
+.reference-card {
+  border: 1px solid var(--line);
+  min-width: 0;
+}
+.reference-art {
+  position: relative;
+  background: var(--black);
+  color: var(--gold);
+  border-bottom: 1px solid var(--line);
+}
+.reference-index {
+  position: absolute;
+  top: 15px;
+  left: 18px;
+  font-size: 0.6rem;
+  color: var(--muted);
+  letter-spacing: 0.12em;
+}
+.concept-drawing {
+  display: block;
+  width: 100%;
+  height: auto;
+  padding: 8px;
+}
+.reference-caption {
+  padding: 20px 18px;
+}
+.reference-caption .eyebrow {
+  font-size: 0.55rem;
+  letter-spacing: 0.1em;
+  margin-bottom: 10px;
+}
+.reference-caption h3 {
+  font-size: 0.95rem;
+  margin: 0 0 16px;
+}
+.reference-caption blockquote {
+  font-size: 0.83rem;
+  line-height: 1.7;
+  overflow-wrap: anywhere;
+  margin: 0 0 18px;
+  color: var(--white);
+}
+.reference-caption .reference-footnote {
+  font-size: 0.6rem;
+  color: var(--muted);
+  line-height: 1.7;
+  margin: 0;
+}
+.reference-limit {
+  font-size: 0.7rem;
+  color: var(--muted);
+  line-height: 1.7;
+  border-top: 1px solid var(--line);
+  padding-top: 16px;
+  margin: 0;
+}
+.reference-empty {
+  border: 1px solid var(--line);
+  padding: 32px;
+  margin: 26px 0;
+}
+.reference-empty > span {
+  font-size: 2rem;
+  color: var(--gold);
+}
+.reference-empty h3 {
+  margin: 10px 0 12px;
+}
+.reference-empty p {
+  font-size: 0.85rem;
+  color: var(--muted);
+  margin: 0;
+  max-width: 540px;
+}
+.handoff-dialog {
+  max-width: 750px;
+}
+.handoff-list {
+  list-style: none;
+  padding: 0;
+  margin: 30px 0;
+}
+.handoff-list li {
+  display: flex;
+  gap: 24px;
+  padding: 18px 0;
+  border-top: 1px solid var(--line);
+}
+.handoff-list li > span {
+  color: var(--gold);
+  font-size: 0.72rem;
+  padding-top: 3px;
+}
+.handoff-list strong {
+  font-size: 0.87rem;
+  font-weight: 500;
+}
+.handoff-list p {
+  font-size: 0.78rem;
+  color: var(--muted);
+  margin: 6px 0 0;
+}
+@media (max-width: 1100px) {
+  .planning-steps {
+    gap: 12px;
+  }
+  .planning-steps button {
+    font-size: 0.68rem;
+  }
+  .planning-app .chat-header {
+    padding-inline: 24px;
+  }
+  .example-banner {
+    padding-inline: 24px;
+  }
+  .example-actions {
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+  .example-actions p {
+    flex: 1 0 100%;
+  }
+}
+@media (max-width: 700px) {
+  .service-notice {
+    margin: 12px 16px 0;
+    padding: 10px 12px;
+  }
+  .service-notice p {
+    font-size: 0.68rem;
+  }
+  .service-notice .text-link {
+    font-size: 0.65rem;
+  }
+}
+@media (max-width: 700px) {
+  .planning-app .chat-header {
+    padding: 14px 16px;
+    min-height: 78px;
+  }
+  .planning-app .chat-header h1 {
+    font-size: 0.8rem;
+    max-width: 165px;
+  }
+  .planning-steps {
+    gap: 8px;
+    justify-content: space-between;
+    padding: 11px 16px;
+  }
+  .planning-steps button {
+    font-size: 0.62rem;
+  }
+  .planning-steps button > span {
+    display: none;
+  }
+  .planning-steps > span {
+    font-size: 0.6rem;
+  }
+  .planning-app .welcome {
+    margin-top: 22px;
+  }
+  .planning-app .welcome h2 {
+    font-size: 2.65rem;
+  }
+  .planning-app .welcome h2 br {
+    display: none;
+  }
+  .planning-app .welcome > p:not(.eyebrow) {
+    font-size: 0.86rem;
+  }
+  .planning-app .suggestions {
+    margin-top: 24px;
+    gap: 9px;
+  }
+  .planning-app .suggestions button {
+    font-size: 0.76rem;
+    padding: 14px;
+  }
+  .planning-app .chat-scroll {
+    padding: 22px 18px;
+  }
+  .example-banner {
+    padding: 12px 16px;
+    gap: 12px;
+    align-items: flex-start;
+  }
+  .example-banner p {
+    font-size: 0.65rem;
+  }
+  .example-banner .text-link {
+    font-size: 0.65rem;
+  }
+  .example-actions {
+    padding: 4px 0;
+  }
+  .example-actions p {
+    font-size: 0.65rem;
+  }
+  .example-actions .button,
+  .example-actions .outline-button {
+    font-size: 0.68rem;
+    padding: 10px 12px;
+  }
+  .planning-dialog {
+    padding: 24px 20px;
+  }
+  .planning-dialog .dialog-heading {
+    gap: 12px;
+  }
+  .planning-dialog .dialog-heading h2 {
+    font-size: 1.7rem;
+  }
+  .planning-dialog .briefing-fields {
+    grid-template-columns: 1fr;
+  }
+  .reference-grid {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+  .reference-art {
+    max-height: 230px;
+    overflow: hidden;
+  }
+  .concept-drawing {
+    max-height: 230px;
+  }
+  .reference-caption {
+    padding: 20px;
+  }
+  .reference-empty {
+    padding: 24px;
+  }
+  .handoff-list li {
+    gap: 16px;
+  }
+}
